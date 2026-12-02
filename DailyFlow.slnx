@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DailyFlow.Application/DailyFlow.Application.csproj" />
+  <Project Path="DailyFlow.Domain/DailyFlow.Domain.csproj" />
+  <Project Path="DailyFlow.Infrastructure/DailyFlow.Infrastructure.csproj" />
+  <Project Path="DailyFlow.Presentation/DailyFlow.Presentation.csproj" />
+</Solution>
